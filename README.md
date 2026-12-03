@@ -1,3 +1,17 @@
+# 🔎 Port Probe — Diagnóstico de conectividade
+
+![Tecnologia](https://img.shields.io/badge/Tecnologia-Python-blue) ![Contexto](https://img.shields.io/badge/Contexto-Diagn%C3%B3stico-green) ![Resumo](https://img.shields.io/badge/Resumo-PT--BR-yellow)
+
+## 🎯 Visão geral
+
+Utilitário Python para diagnóstico de portas e serviços em ambientes próprios ou expressamente autorizados.
+
+> Revisão exclusivamente documental. O conteúdo original, referências e créditos estão preservados abaixo. Instalação e funcionalidades não foram revalidadas.
+
+---
+
+## 📚 Documentação original
+
 # port_probe
 Este script realiza a varredura de portas em um determinado host, verificando quais portas estão abertas e tentando identificar o serviço associado a cada uma delas. O script é multi-threaded, o que permite uma varredura rápida. Ele também utiliza cores e efeitos visuais para tornar a saída no terminal mais informativa e agradável
 
